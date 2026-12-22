@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["convert_batch","convert_metadata_batch","file_indices","open_samples","open_sources","partition_on_time_index_only","project_series","projection_indices","series_batch","source_slice","sparse_projection"],"struct":["MemtableSeriesReader","MetadataTagPlan","NarthexMemtableReader","NarthexSamplesReader"]};
