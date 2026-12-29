@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["MAX_GROUPS","MAX_KEY_BYTES"],"fn":["add_positions","batch_counts","can_count_rows","dictionary_json_get","dictionary_key","dictionary_result","emit_counts","reserve_counts","restore_string_group","specialize_dictionary_aggregate","string_group"],"struct":["DictionaryGroupPhysicalRule","PositionCountExec"],"type":["Totals"]};

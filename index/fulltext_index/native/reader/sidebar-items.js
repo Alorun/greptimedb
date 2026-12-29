@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["MAX_WALK_ROWS_PER_CANDIDATE"],"fn":["advance","decompress","occurrences","read_exact"],"struct":["NativeIndexReader","Occurrences","PairBounds","PositionIndex","SegmentPosting"]};

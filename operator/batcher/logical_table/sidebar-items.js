@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["MAX_BATCH_BYTES","MAX_BATCH_TABLES"],"enum":["SchemaChange"],"fn":["execute_ddl_batch","merged_creates","notify","split_ddl_batches","validate_tag_names"],"struct":["DdlRequest","LogicalTableAlter","LogicalTableCreate","LogicalTableSchema"],"type":["ResponseSender"]};

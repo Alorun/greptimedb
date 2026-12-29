@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"mod":["ddl","logical_table"],"struct":["DdlBatcher"],"trait":["ConversionMemoryLimiter","DdlBatchHandler","PendingRowsBatcher"],"type":["PendingRowsPermit"]};
